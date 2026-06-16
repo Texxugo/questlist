@@ -1,0 +1,26 @@
+const Map<String, List<String>> kMotivationalPacks = {
+  'msg_pack_1': [
+    'Um passo de cada vez. Você está mais perto do que imagina.',
+    'Cada tarefa concluída é uma vitória. Celebre o progresso!',
+    'Foco no que você pode controlar. O resto vem naturalmente.',
+    'Pequenas ações constantes criam grandes resultados.',
+    'Hoje é uma nova oportunidade. Aproveite cada momento.',
+    'Você é capaz de mais do que acredita. Continue.',
+    'A consistência supera o talento. Continue aparecendo.',
+    'Difícil hoje, mais fácil amanhã. Não desista.',
+    'Seu futuro eu agradece o que você faz agora.',
+    'Uma tarefa por vez. Você consegue.',
+  ],
+  'msg_pack_2': [
+    'A jornada de mil léguas começa com um único passo. — Lao Tzu',
+    'O sucesso é a soma de pequenos esforços repetidos. — R. Collier',
+    'A única forma de fazer um bom trabalho é amar o que faz. — Steve Jobs',
+    'Seja a mudança que você quer ver no mundo. — Gandhi',
+    'O modo de começar é parar de falar e começar a fazer. — Walt Disney',
+    'Tudo parece impossível até que seja feito. — Nelson Mandela',
+    'Quanto mais você sabe, mais percebe o quanto não sabe. — Aristóteles',
+    'Nunca desista de um sonho por causa do tempo que levará. — Earl Nightingale',
+    'A educação muda as pessoas que vão transformar o mundo. — Paulo Freire',
+    'Não é o mais forte que sobrevive, mas o mais adaptável. — Darwin',
+  ],
+};
